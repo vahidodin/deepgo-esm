@@ -12,7 +12,7 @@ repository-code: >-
   https://github.com/vahidodin/deepgo-esm
 abstract: >-
   An ESM-embedding based protein function predictor (ESM -> 1D-CNN -> MLP)
-  trained with focal loss on the DeepGOPlus framework, together with an
+  trained with focal loss on the DeepGOPlus framework , together with an
   interpretability pipeline that maps model attributions back to protein
   residues and evaluates them against Pfam/InterPro domains.
 keywords:
