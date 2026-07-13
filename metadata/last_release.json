@@ -1,0 +1,9 @@
+{
+  "current_uniprot_version": "2024_02",
+  "version": "1.0.18",
+  "alphas": {
+    "mf": 0,
+    "bp": 0.67,
+    "cc": 0.54
+  }
+}

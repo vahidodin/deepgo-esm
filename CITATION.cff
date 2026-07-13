@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: >-
+  Interpretable Protein Function Prediction with ESM Embeddings
+message: >-
+  If you use this software, please cite it using the metadata
+  from this file.
+type: software
+authors:
+  - given-names: Vahidodin
+    family-names: Moghimi esfandabadi
+repository-code: >-
+  https://github.com/vahidodin/deepgo-esm
+abstract: >-
+  An ESM-embedding based protein function predictor (ESM -> 1D-CNN -> MLP)
+  trained with focal loss on the DeepGOPlus framework, together with an
+  interpretability pipeline that maps model attributions back to protein
+  residues and evaluates them against Pfam/InterPro domains.
+keywords:
+  - protein function prediction
+  - gene ontology
+  - ESM embeddings
+  - deep learning
+  - interpretability
+  - bioinformatics
+license: BSD-3-Clause
